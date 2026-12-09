@@ -53,7 +53,7 @@ import SectionHeader from '../components/SectionHeader.vue';
 }
 
 .hobby-card {
-  background: @box-background;
+  background: none;
   padding: 0 1.5rem 1.5rem 1.5rem;
   border-radius: 8px;
   border: 1px solid rgba(255, 255, 255, 0.1);
@@ -61,9 +61,12 @@ import SectionHeader from '../components/SectionHeader.vue';
   text-decoration: none;
   display: block;
 
-  &:hover {
-    transform: translateY(-2px);
+  &:hover,
+  &:focus {
     border-color: @purple;
+    box-shadow: 0 6px 18px rgba(128, 90, 213, 0.1);
+    transform: translateY(-2px);
+    background: @box-background;
   }
 
   h3 {

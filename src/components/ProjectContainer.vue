@@ -75,7 +75,7 @@ function handleKeyDown(e: KeyboardEvent) {
   box-sizing: border-box;
   display: flex;
   align-items: flex-start;
-  background: @box-background;
+  background: none;
   border-radius: 8px;
   border: 1px solid rgba(255, 255, 255, 0.1);
   padding: 1.5rem;
@@ -93,6 +93,7 @@ function handleKeyDown(e: KeyboardEvent) {
       border-color: @purple;
       box-shadow: 0 6px 18px rgba(128, 90, 213, 0.1);
       transform: translateY(-2px);
+      background: @box-background;
 
       .link-icon {
         color: @purple;

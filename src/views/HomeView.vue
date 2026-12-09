@@ -25,20 +25,33 @@ useResponsiveDetectorRoot();
       </div>
       <div class="subtext">
         <div class="role">
-          <p>Software Engineer<span class="dash">&nbsp;&ndash;&nbsp;</span><a
+          <p>
+            Lead Software Engineer
+            <span class="dash">&nbsp;&ndash;&nbsp;</span>
+            <a
               href="./documents/Autumn Henderson - Resume.pdf"
               target="_blank"
               rel="noopener noreferrer"
               title="Autumn's Resume"
               class="resume-link">
-              Résumé <i class="fa-solid fa-arrow-up-right-from-square" />
+              Résumé
+              <i class="fa-solid fa-arrow-up-right-from-square" />
             </a>
           </p>
         </div>
         <div class="tagline">
-          I build clean, accessible, performant web apps with excellent UX and modern frontend
-          architecture. I specialize in converting messy or unfinished ideas into polished, reliable
-          products.
+          Builder of the World Wide Web
+          <br />
+          Multidimensional Human
+        </div>
+        <div class="extra-content">
+          <p>
+            I’m currently available for freelance contract work. I’m always open to discussing new
+            ideas and seeing how we can work together, so please feel free to reach out!
+            <br />
+            <br />
+            ...even if just for coffee. I am a coffee fiend...
+          </p>
         </div>
         <SocialMedia />
       </div>
@@ -248,6 +261,13 @@ useResponsiveDetectorRoot();
 .tagline {
   font-size: 1.2rem;
   color: @white-light;
+  font-weight: 100;
+  margin-top: 20px;
+}
+
+.extra-content {
+  font-size: 1.2rem;
+  color: @white;
   font-weight: 100;
   margin-top: 20px;
 }

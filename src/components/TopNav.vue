@@ -72,9 +72,6 @@ function handleOutsideClick(e: MouseEvent) {
       <router-link to="/projects" class="nav-link" :class="{ active: route.path === '/projects' }">
         Projects
       </router-link>
-      <router-link to="/services" class="nav-link" :class="{ active: route.path === '/services' }">
-        Services
-      </router-link>
       <router-link
         to="/personal"
         class="nav-link"
@@ -130,13 +127,6 @@ function handleOutsideClick(e: MouseEvent) {
         :class="{ active: route.path === '/projects' }"
         @click="handleLinkClick('/projects')">
         Projects
-      </router-link>
-      <router-link
-        to="/services"
-        class="nav-link"
-        :class="{ active: route.path === '/services' }"
-        @click="handleLinkClick('/services')">
-        Services
       </router-link>
       <router-link
         to="/personal"
